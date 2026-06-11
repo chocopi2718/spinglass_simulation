@@ -1,0 +1,21 @@
+Simulation Parameters:
+------------------------------
+n_cycles: 400
+dim: 10
+concentration: 20
+gamma: 0.001
+anisotropy: 1.0
+Temperature: 0.0
+Hmax: 8
+H_step: 0.2
+Bprobe: 0.05
+Bsteps: 7
+iterations_per_step: 100
+iterations_per_step_aging: 5
+iterations_per_step_chi: 10
+relax_steps_0: 100
+mcsteps_after_ddi_calculation: 1000
+H_relax_list: [None, 0.2, 0.4, 0.6, 0.8, 1.0, 1.2, 1.4, 1.6, 1.8, 2.0, 2.4, 2.8]
+H_relax_steps: 300
+DDI_SCALE: 0.0001
+H_track_start: 0.2
